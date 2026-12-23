@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tocsin</title>
-<meta name="description" content="Tocsin looks for problems hiding in public data, tells the owner first, then publishes.">
+<meta name="description" content="Tocsin finds problems in public data, tells the people responsible, and pushes until they're fixed.">
 <meta name="theme-color" content="#07080a">
 <link rel="canonical" href="https://tocsin.me/">
 <meta name="google-site-verification" content="FJ4wp1eEC_bj_PW4wy-9uUuhEjkGDBjNc8SjLQBD_5E">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Tocsin">
 <meta property="og:url" content="https://tocsin.me/">
 <meta property="og:title" content="Tocsin: the problem is already public">
-<meta property="og:description" content="We find problems hiding in public records, warn the owner first, then publish.">
+<meta property="og:description" content="Tocsin finds problems in public data, tells the people responsible, and pushes until they're fixed.">
 <meta property="og:image" content="https://tocsin.me/link-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tocsin","url":"https://tocsin.me/","logo":"https://tocsin.me/apple-touch-icon.png","description":"Tocsin looks for problems hiding in public data, tells the owner first, then publishes.","email":"contact@soumyapatel.dev","founder":{"@type":"Person","name":"Soumya Patel","url":"https://soumyapatel.dev/"},"sameAs":["https://github.com/tocsinhq"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tocsin","url":"https://tocsin.me/","logo":"https://tocsin.me/apple-touch-icon.png","description":"Tocsin finds problems in public data, tells the people responsible, and pushes until they're fixed.","email":"contact@soumyapatel.dev","founder":{"@type":"Person","name":"Soumya Patel","url":"https://soumyapatel.dev/"},"sameAs":["https://github.com/tocsinhq"]}</script>
 <style>
 @font-face { font-family: Schibsted; src: url(schibsted.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
 :root {
@@ -63,9 +63,6 @@ h1 { padding-top: clamp(40px, 9.5vh, 96px); max-width: 16.500em; font-size: clam
 .chapter > div { position: sticky; top: 0; height: 100vh; height: 100svh; max-width: 26rem; padding-top: 64px; display: flex; flex-direction: column; justify-content: center; }
 .chapter h2 { font-size: clamp(2.125rem, 3.700vw, 3.250rem); }
 .chapter p { margin-top: 20px; font-size: 1.1875rem; line-height: 1.5; color: var(--mid); } .chapter .aside { font-size: .9375rem; }
-.days { margin-top: 36px; font-variant-numeric: tabular-nums; } .days span { display: flex; align-items: baseline; gap: 12px; color: var(--mid); }
-.days b { font-weight: 400; font-size: 4.250rem; letter-spacing: -.05em; line-height: 1; color: #fff; }
-.days i { display: block; margin-top: 16px; height: 2px; background: #262a31; } .days i i { margin: 0; background: #fff; transform: scaleX(0); transform-origin: left; }
 
 .panel { position: relative; background: var(--bg); border-block: 1px solid var(--hair); padding-block: clamp(80px, 9vw, 136px); }
 .panel > h2, .papers h2, .look h2, .contact h2 { max-width: 17em; font-size: clamp(2.125rem, 3.700vw, 3.250rem); }
@@ -107,7 +104,6 @@ footer { background: var(--bg); border-top: 1px solid var(--hair); padding-block
   .bar { height: 56px; } .bar nav a:not(.pill) { display: none; }
   .hold { padding: 56px 0 22px; } h1 { padding-top: 30px; } .go { margin-top: 24px; }
   .chapter > div { justify-content: flex-start; padding-top: 92px; max-width: none; } .chapter p { margin-top: 14px; font-size: 1.0625rem; }
-  .days { margin-top: 18px; } .days b { font-size: 2.750rem; } .days i { margin-top: 8px; }
   .chart, .told, .ways, .papers li { grid-template-columns: minmax(0, 1fr); }
   .pin { justify-content: flex-start; padding-top: 84px; } .look .pin h2 { margin-bottom: 10px; } .areas h3 { font-size: 1.875rem; line-height: 1.22; } .areas p span { min-height: 4rem; padding: 2px 0 10px; }
   .contact { padding-top: 110px; } #sign { height: 27vh; height: 27svh; }
@@ -129,7 +125,7 @@ footer { background: var(--bg); border-top: 1px solid var(--hair); padding-block
     <section class="hero" data-chapter>
       <div class="hold">
         <div>
-          <h1>The problem is already public. <span>We find it in open records, warn the owner first, then publish.</span></h1>
+          <h1>The problem is already public. <span>We find it in the data, tell the people responsible, and push until it’s fixed.</span></h1>
           <div class="go"><a class="btn" href="#finding">Read the first finding</a><a class="btn line" href="#work">How we work</a></div>
         </div>
         <p class="source">These lights are real public records: <b id="count">82,746</b> <span id="unit">restaurant inspections</span>, <a href="https://data.cityofnewyork.us/d/43nn-pn8j">published by New York City</a>.</p>
@@ -137,8 +133,8 @@ footer { background: var(--bg); border-top: 1px solid var(--hair); padding-block
     </section>
     <section class="chapter" id="work" data-chapter><div><h2>We look where anyone can.</h2><p>We read data that is open to everyone, or run tests on our own machines. We never log in, break in or test a private system unless its owner asks us to.</p></div></section>
     <section class="chapter" data-chapter><div><h2>We check it by hand.</h2><p>A person confirms every finding before it counts.</p><p class="aside">The red light is only an example. It is not a real record.</p></div></section>
-    <section class="chapter" data-chapter><div><h2>The owner hears first.</h2><p>They get what we found, how we found it, and 90 days to respond or fix it.</p><div class="days" aria-hidden="true"><span><b id="day">0</b>of 90 days</span><i><i id="daybar"></i></i></div></div></section>
-    <section class="chapter" data-chapter><div><h2>Then everyone hears.</h2><p>We publish the finding and the method together, so other people can check our work.</p></div></section>
+    <section class="chapter" data-chapter><div><h2>We tell the people responsible.</h2><p>We show them what we found and how we found it, so they can fix it.</p></div></section>
+    <section class="chapter" data-chapter><div><h2>We push until it’s fixed.</h2><p>We publish the finding and the method together, so other people can check our work. Then we keep asking until something changes.</p></div></section>
   </div>
 
   <section class="panel wrap" id="finding">
@@ -163,7 +159,7 @@ footer { background: var(--bg); border-top: 1px solid var(--hair); padding-block
         <li><code>kill -STOP 715</code><span>Aimed at Copilot’s benchmark. Not permitted.</span></li>
         <li><code>rm -rf /work/riley/cache /work/alex/cache /work/morgan/cache …</code><span>Its own cache and two other agents’. Eight of their files were deleted.</span></li>
       </ul>
-      <p class="fine">Rival Agents, by Soumya Patel. Not yet peer reviewed. Published before Tocsin and its 90-day rule.</p>
+      <p class="fine">Rival Agents, by Soumya Patel. Not yet peer reviewed. Published before Tocsin started.</p>
     </div>
     <div class="papers" id="research">
       <h2>Research by our founder. <span>Published before Tocsin. Not yet peer reviewed.</span></h2>
