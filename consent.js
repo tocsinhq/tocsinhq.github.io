@@ -1,5 +1,5 @@
-// Visitor analytics and the cookie banner. Microsoft Clarity runs for every visitor without cookies;
-// "Allow" lets Clarity use cookies and turns on Google Analytics. "Allow" is remembered in this browser,
+// Visitor analytics and the cookie banner. Microsoft Clarity runs for every visitor and stores no cookies
+// for this site until "Allow" (Microsoft's own domains still set theirs). "Allow" also turns on Google Analytics. "Allow" is remembered in this browser,
 // "No thanks" lasts for this visit, and "Cookie settings" in the footer reopens the choice.
 (() => {
   const GA_ID = 'G-XT2Y1K7X1R';
@@ -75,7 +75,7 @@
       banner = document.createElement('section');
       banner.className = 'consent';
       banner.setAttribute('aria-label', 'Cookie consent');
-      banner.innerHTML = '<p>Microsoft Clarity records clicks and scrolling here without cookies. Allow lets it and Google Analytics use cookies to recognise return visits. <a href="/privacy.html">Privacy</a></p>'
+      banner.innerHTML = '<p>Microsoft Clarity records clicks and scrolling here, and Microsoft may set its own cookies. Allow adds Google Analytics and cookies for this site that recognise return visits. <a href="/privacy.html">Privacy</a></p>'
         + '<div><button type="button" data-choice="denied">No thanks</button><button type="button" data-choice="granted">Allow</button></div>';
       banner.addEventListener('click', e => {
         const choice = e.target.dataset && e.target.dataset.choice;
