@@ -22,7 +22,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tocsin","url":"https://tocsin.me/","logo":"https://tocsin.me/apple-touch-icon.png","description":"Tocsin finds problems in public data, tells the people responsible, and pushes until they're fixed.","email":"contact@soumyapatel.dev","founder":{"@type":"Person","name":"Soumya Patel","url":"https://soumyapatel.dev/"},"sameAs":["https://github.com/tocsinhq"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tocsin","url":"https://tocsin.me/","logo":"https://tocsin.me/apple-touch-icon.png","description":"Tocsin finds problems in public data, tells the people responsible, and pushes until they're fixed.","email":"contact@soumyapatel.dev","founder":{"@type":"Person","name":"Soumya Patel","url":"https://soumyapatel.dev/"},"sameAs":["https://www.linkedin.com/company/tocsinhq/","https://bsky.app/profile/tocsin.me","https://x.com/tocsinhq","https://www.instagram.com/tocsinhq/","https://github.com/tocsinhq"]}</script>
 <style>
 @font-face { font-family: Schibsted; src: url(schibsted.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
 :root {
@@ -96,7 +96,8 @@ code { font: .9375rem/1.5 ui-monospace, "Cascadia Mono", Menlo, Consolas, monosp
 
 .contact { min-height: 100vh; min-height: 100svh; padding-top: 18vh; } #sign { height: 44vh; height: 44svh; }
 .ways { margin-top: 44px; display: grid; grid-template-columns: repeat(2, minmax(0, 22rem)); gap: 28px 56px; } .ways h3 { font-size: 1.1875rem; letter-spacing: -.02em; } .ways p { margin-top: 8px; color: var(--mid); }
-footer { background: var(--bg); border-top: 1px solid var(--hair); padding-block: 26px 34px; font-size: .9375rem; color: var(--low); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 40px; }
+footer.wrap { background: var(--bg); border-top: 1px solid var(--hair); padding-block: 26px 34px; font-size: .9375rem; color: var(--low); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 40px; }
+.social { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px clamp(12px, 3.6vw, 22px); margin-bottom: 10px; } .social a { padding: 6px 0; color: var(--mid); } .social a:hover { color: #fff; }
 .legal { display: flex; gap: 22px; } .legal button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: .22em; cursor: pointer; } .legal a:hover, .legal button:hover { color: #fff; }
 
 @media (max-width: 820px) {
@@ -217,6 +218,7 @@ footer { background: var(--bg); border-top: 1px solid var(--hair); padding-block
 </main>
 
 <footer class="wrap">
+  <nav class="social" aria-label="Tocsin on social media"><a rel="me" href="https://www.linkedin.com/company/tocsinhq/">LinkedIn</a><a rel="me" href="https://bsky.app/profile/tocsin.me">Bluesky</a><a rel="me" href="https://x.com/tocsinhq">X</a><a rel="me" href="https://www.instagram.com/tocsinhq/">Instagram</a><a rel="me" href="https://github.com/tocsinhq">GitHub</a></nav>
   <span>Tocsin is an old word for an alarm. We are independent and unpaid, and not a registered organization yet.</span>
   <span>Not affiliated with Tocsin Group, LLC.</span>
   <span class="legal"><a href="privacy.html">Privacy</a><button type="button" data-consent>Cookie settings</button></span>
